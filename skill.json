@@ -1,0 +1,25 @@
+{
+  "name": "price-comparison-shopper-cn",
+  "version": "1.1.0",
+  "description": "中国版比价购物助手 - 支持淘宝、京东、拼多多、唯品会多平台比价，自动搜索并返回最优价格和购买链接",
+  "author": "ZYQ",
+  "keywords": ["shopping", "price", "comparison", "比价", "淘宝", "京东", "拼多多", "唯品会"],
+  "homepage": "https://clawhub.com",
+  "license": "MIT",
+  "metadata": {
+    "openclaw": {
+      "emoji": "🛒",
+      "category": "shopping",
+      "requires": {
+        "skills": ["web_search", "web_fetch", "browser"]
+      },
+      "triggers": [
+        "帮我查一下",
+        "比价",
+        "查价格",
+        "多少钱",
+        "价格对比"
+      ]
+    }
+  }
+}
